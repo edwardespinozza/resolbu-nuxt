@@ -1,0 +1,28 @@
+{
+  // ---- Vue / Volar ----
+  "vue.enableTakeOverMode": true, // Volar reemplaza a TS/JS predeterminado
+  "typescript.tsdk": "node_modules/typescript/lib", // Usa TS del proyecto (no global)
+  "editor.formatOnSave": true,
+
+  // ---- ESLint ----
+  "eslint.enable": true,
+  "eslint.run": "onSave",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit" // Aplica fixes de eslint al guardar
+  },
+
+  // ---- Tailwind CSS ----
+  "tailwindCSS.experimental.classRegex": [
+    ["clsx\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]
+  ],
+  "tailwindCSS.includeLanguages": {
+    "vue": "html",
+    "javascript": "javascript",
+    "typescript": "typescript"
+  },
+
+  // ---- General ----
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  /* "editor.defaultFormatter": "esbenp.prettier-vscode" */ // Si usas Prettier
+}
